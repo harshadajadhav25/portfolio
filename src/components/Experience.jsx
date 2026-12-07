@@ -1,6 +1,6 @@
 const experiences = [
   {
-    role: "Data Engineer",
+    role: "Data Analyst",
     company: "National Hispanic Health Research Institute (NHHRI)",
     location: "Hartford, CT (Remote)",
     period: "Feb 2026 – Jul 2026",
@@ -11,10 +11,10 @@ const experiences = [
     ],
   },
   {
-    role: "Data Engineer",
+    role: "Data Science Fellow",
     company: "Chicago Education Advocacy Cooperative (ChiEAC)",
     location: "Chicago, IL (Remote)",
-    period: "Aug 2025 – Jan 2026",
+    period: "Aug 2025 – Jul 2026",
     points: [
       "Engineered Bronze–Silver–Gold medallion architecture using PySpark, SQL, and Delta Lake to transform 9,000 customer records into validated, analytics-ready datasets through automated ETL pipelines and data quality checks.",
       "Built Gold-layer analytical data marts for churn segmentation, customer value, and retention analysis across 4 membership tiers, calculating a 19.73% churn rate and customer retention KPIs.",
@@ -22,7 +22,7 @@ const experiences = [
     ],
   },
   {
-    role: "Data Developer",
+    role: "Instructional Student Assistant",
     company: "California State University, Los Angeles",
     location: "Los Angeles, CA",
     period: "Aug 2025 – Jan 2026",
@@ -32,7 +32,7 @@ const experiences = [
     ],
   },
   {
-    role: "Big Data Developer",
+    role: "Big Data and Cloud Developer",
     company: "Abzooba India Infotech Pvt. Ltd.",
     location: "Pune, India",
     period: "Jun 2021 – Jun 2023",

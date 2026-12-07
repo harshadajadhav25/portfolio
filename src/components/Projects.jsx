@@ -1,62 +1,64 @@
+
 import { FiExternalLink, FiGithub } from "react-icons/fi";
 
 const projects = [
   {
-  title: "InsightAI – AI-Powered Data Analyst Agent",
-  technologies: [
-    "Python",
-    "Groq API",
-    "Pandas",
-    "Streamlit",
-    "Plotly",
-  ],
-  description:
-    "Built a conversational analytics application using Streamlit and the Groq API, enabling natural-language SQL and Pandas querying over uploaded datasets.",
-  highlights: [
-    "Automated exploratory data analysis with data sanitization, Plotly chart selection, and code validation for LLM-generated analysis.",
-  ],
-  github:
-    "https://github.com/harshadajadhav25/ai-data-analyst-agent",
-  demo: "https://ai-data-analyst-agent-csv.streamlit.app/",
-},
-
-{
-  title: "Fraud Risk Analysis",
-  technologies: [
-    "Python",
-    "SQL",
-    "Batch Data Processing",
-    "Data Validation",
-    "Feature Engineering",
-  ],
-  description:
-    "Developed a batch data pipeline to process 280,000+ financial transaction records, applying feature normalization and aggregation to prepare inputs for fraud risk models.",
-  highlights: [
-    "Implemented data validation rules for a transaction dataset with a fraud rate below 0.2%, preparing consistent datasets for downstream analysis.",
-  ],
-  github:
-    "https://github.com/harshadajadhav25/Fraud-Risk-Analysis",
-  },
-
-  {
-    title: "Crime Data Analysis & Visualization",
+    title: "Banking Customer Intelligence Platform",
     technologies: [
       "Python",
-      "Pandas",
-      "NumPy",
-      "SQL",
-      "Tableau",
-      "EDA",
+      "PostgreSQL",
+      "dbt",
+      "ETL",
+      "Machine Learning",
+      "RAG",
+      "Streamlit",
     ],
     description:
-      "Cleaned, standardized, and analyzed 1M+ LAPD crime records using Python and SQL, improving data quality by 25% through data preprocessing and schema normalization.",
+      "Built an end-to-end ETL pipeline using Python, PostgreSQL, and dbt, processing 1.06M+ transactions to create Customer 360 models for 4,500 customers.",
     highlights: [
-      "Built interactive Tableau dashboards with geospatial and time-series visualizations to identify crime hotspots and seasonal trends, enabling data-driven public safety analysis.",
+      "Developed K-Means clustering to identify 5 customer segments and generate 12,175 personalized product recommendations.",
+      "Integrated a Hybrid RAG Copilot using Sentence Transformers and Groq LLMs into an interactive Streamlit dashboard.",
     ],
     github:
-      "https://github.com/harshadajadhav25/crime-data-analysis",
+      "https://github.com/harshadajadhav25/banking-customer-segmentation",
+    demo:
+      "https://banking-customer-segmentation-intelligence.streamlit.app/",
   },
-
+  {
+    title: "InsightAI – AI-Powered Data Analyst Agent",
+    technologies: [
+      "Python",
+      "Groq API",
+      "Pandas",
+      "Streamlit",
+      "Plotly",
+    ],
+    description:
+      "Built a conversational analytics application using Streamlit and the Groq API, enabling natural-language SQL and Pandas querying over uploaded datasets.",
+    highlights: [
+      "Automated exploratory data analysis with data sanitization, Plotly chart selection, and code validation for LLM-generated analysis.",
+    ],
+    github:
+      "https://github.com/harshadajadhav25/ai-data-analyst-agent",
+    demo: "https://ai-data-analyst-agent-csv.streamlit.app/",
+  },
+  {
+    title: "Fraud Risk Analysis",
+    technologies: [
+      "Python",
+      "SQL",
+      "Batch Data Processing",
+      "Data Validation",
+      "Feature Engineering",
+    ],
+    description:
+      "Developed a batch data pipeline to process 280,000+ financial transaction records, applying feature normalization and aggregation to prepare inputs for fraud risk models.",
+    highlights: [
+      "Implemented data validation rules for a transaction dataset with a fraud rate below 0.2%, preparing consistent datasets for downstream analysis.",
+    ],
+    github:
+      "https://github.com/harshadajadhav25/Fraud-Risk-Analysis",
+  },
   {
     title: "Customer Churn Prediction & Analytics",
     technologies: [
@@ -76,6 +78,24 @@ const projects = [
     demo:
       "https://customer-churn-ml-dashboard.streamlit.app/",
   },
+  {
+    title: "Crime Data Analysis & Visualization",
+    technologies: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Tableau",
+      "EDA",
+    ],
+    description:
+      "Cleaned, standardized, and analyzed 1M+ LAPD crime records using Python and SQL, improving data quality by 25% through data preprocessing and schema normalization.",
+    highlights: [
+      "Built interactive Tableau dashboards with geospatial and time-series visualizations to identify crime hotspots and seasonal trends, enabling data-driven public safety analysis.",
+    ],
+    github:
+      "https://github.com/harshadajadhav25/crime-data-analysis",
+  },
 ];
 
 function Projects() {
@@ -94,8 +114,9 @@ function Projects() {
         </h2>
 
         <p className="mb-12 max-w-2xl leading-7 text-slate-400">
-          A selection of data analytics, machine learning, visualization, and
-          AI-powered projects focused on solving real-world business problems.
+          A selection of data engineering, analytics, machine learning,
+          visualization, and AI-powered projects focused on building
+          scalable data solutions and solving real-world business problems.
         </p>
 
         <div className="grid gap-6 md:grid-cols-2">
